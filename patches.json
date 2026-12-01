@@ -1,5 +1,5 @@
 {
   "config/gonzales-test-folder/example.json": {
-    "test": false
+    "test": true
   }
 }
