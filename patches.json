@@ -4,11 +4,11 @@
   },
   "config/gonzales-test.json": {
     "volume": 67,
-    "enabled": true
+    "enabled": false
   },
   "config/sodium-options.json": {
     "quality": {
-      "leaves_quality": "FANCY"
+      "leaves_quality": "FAST"
     }
   }
 }
