@@ -1,5 +1,8 @@
 {
   "config/gonzales-test-folder/example.json": {
     "test": true
+  },
+  "config/gonzales-test.json": {
+    "volume": 67
   }
 }
