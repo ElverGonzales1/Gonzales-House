@@ -3,7 +3,7 @@
     "test": false
   },
   "config/gonzales-test.json": {
-    "volume": 69,
+    "volume": 67,
     "enabled": true
   }
 }
