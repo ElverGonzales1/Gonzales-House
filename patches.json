@@ -1,14 +1,1 @@
-{
-  "config/gonzales-test-folder/example.json": {
-    "test": true
-  },
-  "config/gonzales-test.json": {
-    "volume": 67,
-    "enabled": false
-  },
-  "config/sodium-options.json": {
-    "quality": {
-      "leaves_quality": "FAST"
-    }
-  }
-}
+{}
