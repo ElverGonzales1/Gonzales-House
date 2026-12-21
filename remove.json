@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "rules": [
+    {
+      "id": "4c6670f860a24eb8b0c1386d14faca56",
+      "label": "SecurityCraft",
+      "enabled": true,
+      "config_mode": "always",
+      "mod_ids": [
+        "securitycraft"
+      ],
+      "mod_files": [],
+      "config_files": [
+        "securitycraft-client.json",
+        "securitycraft-server.json"
+      ],
+      "config_folders": []
+    }
+  ]
+}
